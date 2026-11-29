@@ -6,7 +6,8 @@ categories: [industry-analysis]
 tags: [battery, samsung-sdi, lithium-ion, cell-manufacturing, ess, solid-state-battery, industry-analysis]
 toc: true
 mermaid: true
-status: ready
+status: published
+date: 2026-11-29 17:02:02 +09:00
 ---
 
 ## 이 시리즈를 시작하며
