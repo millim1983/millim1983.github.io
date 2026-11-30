@@ -6,7 +6,8 @@ categories: [industry-analysis]
 tags: [battery, manufacturing-ai, smart-factory, lighthouse-network, battery-passport, formation, industry-analysis]
 toc: true
 mermaid: true
-status: ready
+status: published
+date: 2026-11-30 18:10:23 +09:00
 ---
 
 ## 이 글이 묻는 것
