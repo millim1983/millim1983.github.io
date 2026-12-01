@@ -6,7 +6,8 @@ categories: [ax]
 tags: [digital-twin, ocean-digital-twin, unreal-engine, opendrift, leeway, search-and-rescue, cesium-for-unreal, remote-control-api, mqtt, iso-23247]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-02 01:46:37 +09:00
 ---
 
 ## 1. 다루는 시스템
