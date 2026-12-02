@@ -6,7 +6,8 @@ categories: [building-with-ai]
 tags: [multi-agent, orchestration, checkpoint, handoff, human-in-the-loop, failure-taxonomy, fail-safe, langgraph]
 toc: true
 mermaid: true
-status: ready
+status: published
+date: 2026-12-03 07:10:56 +09:00
 ---
 
 ## 0. 흩어진 글을 한 장으로
