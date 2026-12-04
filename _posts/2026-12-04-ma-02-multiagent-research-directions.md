@@ -6,7 +6,8 @@ categories: [building-with-ai]
 tags: [multi-agent, llm-agents, paper-review, failure-analysis, reinforcement-learning, agent-workflow, benchmark]
 toc: true
 mermaid: true
-status: ready
+status: published
+date: 2026-12-04 10:33:28 +09:00
 ---
 
 ## 왜 논문 쪽을 따로 정리하나
