@@ -1,0 +1,16 @@
+z=-6 p=0.0025 dCE/dz=-0.9975 dMSE/dz=-0.0025
+z=-2 p=0.1192 dCE/dz=-0.8808 dMSE/dz=-0.0925
+z=+0 p=0.5000 dCE/dz=-0.5000 dMSE/dz=-0.1250
+z=+2 p=0.8808 dCE/dz=-0.1192 dMSE/dz=-0.0125
+ce steps=200: |grad| step0=0.6989 step50=0.0340 w=[ 1.975 -0.949  0.021] acc=0.799 NLL=0.4337
+mse steps=200: |grad| step0=0.0126 step50=0.0147 w=[-2.3    4.077  0.094] acc=0.269 NLL=3.2247
+ce steps=2000: |grad| step0=0.6989 step50=0.0340 w=[ 1.983 -0.953  0.021] acc=0.799 NLL=0.4337
+mse steps=2000: |grad| step0=0.0126 step50=0.0147 w=[ 1.944 -0.953  0.003] acc=0.799 NLL=0.4338
+mean 6.5714 MSE argmin 6.5714
+median 3.0 MAE argmin 3.0
+pt=0.5 CE=0.6931 FL=0.173287 CE/FL=4.0
+pt=0.9 CE=0.1054 FL=0.001054 CE/FL=100.0
+pt=0.968 CE=0.0325 FL=0.000033 CE/FL=976.6
+OLS   [ 1.1447  0.6475 -2.1203]
+ridge [ 1.0413  0.6177 -1.9864]
+MAP   [ 1.0413  0.6177 -1.9864]

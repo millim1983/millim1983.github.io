@@ -1,0 +1,30 @@
+== polynomial degree (OLS) ==
+deg= 1 bias2=0.1543 var=0.0207 sum+noise=0.2650 empirical=0.2646
+deg= 3 bias2=0.0032 var=0.0125 sum+noise=0.1057 empirical=0.1050
+deg= 5 bias2=0.0000 var=0.0228 sum+noise=0.1128 empirical=0.1124
+deg= 9 bias2=0.0012 var=0.5921 sum+noise=0.6833 empirical=0.6854
+deg=12 bias2=0.4493 var=324.0593 sum+noise=324.5987 empirical=324.6032
+== ridge, degree 12 ==
+alpha=0.0001 bias2=0.0002 var=0.1070 sum+noise=0.1972 empirical=0.1985
+alpha=0.01 bias2=0.0031 var=0.0328 sum+noise=0.1259 empirical=0.1263
+alpha=0.1 bias2=0.0194 var=0.0212 sum+noise=0.1306 empirical=0.1304
+alpha=1 bias2=0.0598 var=0.0256 sum+noise=0.1754 empirical=0.1750
+alpha=10 bias2=0.1112 var=0.0154 sum+noise=0.2166 empirical=0.2159
+== lasso, degree 12: nonzero coefficients ==
+alpha=0.001 nonzero=4/12
+alpha=0.01 nonzero=2/12
+alpha=0.1 nonzero=2/12
+ridge alpha=0.01 nonzero=12/12
+== 10-fold CV on one training set vs true test error ==
+deg= 1 CV10=0.2493 (fold sd 0.1366) true=0.2988
+deg= 3 CV10=0.1239 (fold sd 0.0555) true=0.1026
+deg= 5 CV10=0.1147 (fold sd 0.0755) true=0.1076
+deg= 9 CV10=0.3273 (fold sd 0.5470) true=0.3218
+deg=12 CV10=55.0862 (fold sd 164.4146) true=1.7278
+deg=12 fold errors (sorted): [8.0000e-02 9.0000e-02 1.6000e-01 2.2000e-01 2.4000e-01 3.2000e-01
+ 4.5000e-01 1.0600e+00 2.5770e+01 5.2246e+02]
+== variability of CV estimate (degree 3) ==
+k= 5 same data, 200 splits: mean=0.1160 sd=0.0126
+k=10 same data, 200 splits: mean=0.1134 sd=0.0061
+k= 5 new data each time, 300 sets: sd of CV=0.0401 mean naive SE=0.0294
+k=10 new data each time, 300 sets: sd of CV=0.0345 mean naive SE=0.0277
