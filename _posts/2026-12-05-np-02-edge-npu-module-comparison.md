@@ -6,7 +6,8 @@ categories: [ax]
 tags: [npu, edge-ai, m2-accelerator, hailo, deepx, coral-edge-tpu, mobilint, benchmark, quantization]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-05 17:33:53 +09:00
 ---
 
 ## 0. 이 글의 범위
