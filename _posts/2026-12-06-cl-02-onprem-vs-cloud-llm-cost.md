@@ -7,7 +7,8 @@ tags: [llm-cost, tco, on-premise-llm, llm-api-pricing, gpu-server, break-even-an
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-06 17:20:26 +09:00
 ---
 
 ## 0. 이 글의 범위
