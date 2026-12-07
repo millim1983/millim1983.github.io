@@ -6,7 +6,8 @@ categories: [ax]
 tags: [npu, ai-accelerator, datacenter-inference, furiosaai, rebellions, nvidia-l4, nvidia-l40s, mlperf, llm-serving, benchmark]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-07 18:09:08 +09:00
 ---
 
 ## 0. 이 글의 범위
