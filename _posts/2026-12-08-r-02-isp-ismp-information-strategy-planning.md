@@ -6,7 +6,8 @@ categories: [design-architecture]
 tags: [isp, ismp, information-strategy-planning, information-system-master-plan, rfp, requirements-engineering, enterprise-architecture, public-sector]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-08 20:25:02 +09:00
 ---
 
 이 글은 공개된 법령과 공식 가이드 원문을 읽고 정리한 스터디 노트다. 근거 문서와 이 글에서 쓰는 약칭은 다음과 같다.
