@@ -6,7 +6,8 @@ categories: [building-with-ai]
 tags: [claude-code, solutionizing, workflow-automation, project-management, configuration, multi-tenancy, twelve-factor]
 toc: true
 mermaid: true
-status: draft
+status: published
+date: 2026-12-09 21:06:34 +09:00
 ---
 
 ## 1. 왜 솔루션화인가
