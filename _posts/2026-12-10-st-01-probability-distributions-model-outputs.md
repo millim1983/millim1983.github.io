@@ -7,7 +7,8 @@ tags: [statistics, probability-distribution, bernoulli, categorical-distribution
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-10 23:54:23 +09:00
 ---
 
 이 글은 AI 모델의 출력을 확률분포로 읽는 방법을 정리한 스터디 노트다. 분류 모델의 시그모이드와 소프트맥스, 회귀 모델의 정규분포 가정, 로짓과 온도, 출력 확률의 보정 순서로 다룬다. 근거는 Bishop 의 「Pattern Recognition and Machine Learning」(이하 PRML), Guo et al.(2017) 원논문, scikit-learn 공식 문서다. 예제 출력은 모두 아래 코드를 seed 고정으로 실행한 결과다.
