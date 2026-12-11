@@ -7,7 +7,8 @@ tags: [statistics, maximum-likelihood, negative-log-likelihood, cross-entropy, m
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-12 00:54:34 +09:00
 ---
 
 이 글은 손실 함수를 최대우도추정에서 유도하는 스터디 노트다. [앞 글](/questions/st-01-probability-distributions-model-outputs/)에서 모델 출력을 베르누이 분포, 범주형 분포, 정규분포의 모수로 읽었다. 이 글은 분포 가정마다 손실(교차 엔트로피, 평균제곱오차 MSE, 평균절대오차 MAE)을 유도한다. 이어서 정규화를 MAP 추정으로 해석하고, 클래스 불균형에 쓰는 가중 교차 엔트로피와 focal loss 를 다룬다. 근거는 Bishop 의 「Pattern Recognition and Machine Learning」(이하 PRML), Goodfellow, Bengio & Courville 의 「Deep Learning」 공개본(이하 DL), Hastie, Tibshirani & Friedman 의 「The Elements of Statistical Learning」 공개본(이하 ESL), Lin et al.(2017) 원논문이다. 예제 출력은 모두 아래 코드를 seed 고정으로 실행한 결과다.
