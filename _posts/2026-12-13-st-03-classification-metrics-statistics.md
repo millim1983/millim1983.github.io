@@ -7,7 +7,8 @@ tags: [statistics, classification-metrics, precision-recall, roc-auc, pr-auc, co
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-13 00:09:47 +09:00
 ---
 
 이 글은 이진 분류 모델의 평가 지표를 통계 관점에서 정리한 스터디 노트다. 정리 순서는 혼동행렬, 정확도의 기준선, ROC 곡선과 PR 곡선, 지표 값의 신뢰구간이다. 근거는 글 끝 참고 자료의 교과서, 원논문, scikit-learn 공식 문서다. 예제 코드의 출력은 모두 아래 코드를 seed 고정으로 실행한 결과다.
