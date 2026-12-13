@@ -7,7 +7,8 @@ tags: [statistics, bias-variance-tradeoff, overfitting, expected-prediction-erro
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-13 22:57:10 +09:00
 ---
 
 이 글은 편향-분산 트레이드오프를 식과 시뮬레이션으로 정리한 스터디 노트다. [앞 글](/questions/st-02-maximum-likelihood-loss-functions/)에서 MSE 를 정규분포 가정의 음의 로그우도로, 릿지를 MAP 추정으로 유도했다. 이 글은 같은 제곱오차 기준에서 예측 오차가 어디서 생기는지 나누고, 정규화와 교차검증이 그 중 어느 항을 다루는지 본다. 근거는 Hastie, Tibshirani & Friedman 의 「The Elements of Statistical Learning」 공개본(이하 ESL) 3장과 7장, Goodfellow, Bengio & Courville 의 「Deep Learning」 공개본(이하 DL), Bengio & Grandvalet(2004), Belkin et al.(2019), scikit-learn 교차검증 문서다. 예제 출력은 모두 아래 코드를 seed 고정으로 실행한 결과다.
