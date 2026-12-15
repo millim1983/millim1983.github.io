@@ -6,7 +6,8 @@ categories: [design-architecture]
 tags: [csap, cloud-security-certification, public-cloud, n2sf, cloud-computing-act, digital-service-contract, public-sector]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-16 04:53:25 +09:00
 ---
 
 이 글은 법령과 고시, 기관 안내 원문을 읽고 정리한 스터디 노트다. 원문 조회일은 모두 2026년 12월 15일이다.
