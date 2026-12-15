@@ -1,0 +1,75 @@
+[1] accuracy on test set (first 2000 of pool) / full pool 20000
+  LR  acc2000=0.7125 acc20000=0.7193
+  NB  acc2000=0.6720 acc20000=0.6825
+  KNN acc2000=0.7740 acc20000=0.7798
+  DT  acc2000=0.7850 acc20000=0.7820
+  GB  acc2000=0.8495 acc20000=0.8559
+  RF  acc2000=0.8690 acc20000=0.8736
+
+[2] McNemar, A=GB, B=RF, n=2000
+  n00=214 n01=87 n10=48 n11=1651  discordant=135
+  acc_A=0.8495 acc_B=0.8690 diff(B-A)=0.0195
+  exact binomial     p=0.0010  (scipy binomtest p=0.0010)
+  chi2 corrected     stat=10.6963 p=0.0011  (manual stat=10.6963)
+  chi2 uncorrected   stat=11.2667 p=0.0008
+
+[3] standard error of diff(B-A)
+  independent-samples formula se=0.01099
+  paired (per-example difference) se=0.00579  ratio=1.90
+  agreement rate=0.9325
+
+[4] bootstrap 95% CI of diff(B-A), n_resamples=9999
+  paired=True  percentile [0.0085, 0.0310] width=0.0225 boot_se=0.00577
+  paired=True  BCa        [0.0085, 0.0310] width=0.0225 boot_se=0.00577
+  paired=False percentile [-0.0015, 0.0415] width=0.0430 boot_se=0.01085
+  paired=False BCa        [-0.0015, 0.0415] width=0.0430 boot_se=0.01085
+
+[5] test-set size vs p-value (first n of pool)
+  A=GB  B=RF  n=  500 n01=  29 n10=  11 diff=+0.0360 CI=[+0.0120, +0.0620] exact_p=0.00643
+  A=GB  B=RF  n= 2000 n01=  87 n10=  48 diff=+0.0195 CI=[+0.0085, +0.0310] exact_p=0.000999
+  A=GB  B=RF  n=20000 n01= 858 n10= 505 diff=+0.0176 CI=[+0.0141, +0.0213] exact_p=8.97e-22
+  A=KNN B=DT  n=  500 n01=  64 n10=  60 diff=+0.0080 CI=[-0.0360, +0.0520] exact_p=0.788
+  A=KNN B=DT  n= 2000 n01= 232 n10= 210 diff=+0.0110 CI=[-0.0095, +0.0320] exact_p=0.318
+  A=KNN B=DT  n=20000 n01=2196 n10=2152 diff=+0.0022 CI=[-0.0041, +0.0087] exact_p=0.514
+
+[6] 5x2cv paired t on S (3000 examples), A=GB, B=RF, df=5
+  seed=0 p1(1)=+0.0300 t=+4.041 p=0.0099
+  seed=1 p1(1)=+0.0113 t=+1.225 p=0.2750
+  seed=2 p1(1)=+0.0160 t=+1.353 p=0.2341
+  seed=3 p1(1)=+0.0493 t=+5.475 p=0.0028
+  seed=4 p1(1)=+0.0240 t=+1.791 p=0.1332
+
+[7] all 15 pairs, exact McNemar, n=500, alpha=0.05
+  NB -RF  raw=1.24e-21 bonf=1.87e-20 holm=1.87e-20 reject raw/bonf/holm=1/1/1
+  LR -RF  raw=6.65e-17 bonf=9.97e-16 holm=9.3e-16 reject raw/bonf/holm=1/1/1
+  NB -GB  raw=9.43e-16 bonf=1.41e-14 holm=1.23e-14 reject raw/bonf/holm=1/1/1
+  LR -GB  raw=2.23e-11 bonf=3.35e-10 holm=2.68e-10 reject raw/bonf/holm=1/1/1
+  KNN-RF  raw=2.57e-09 bonf=3.85e-08 holm=2.83e-08 reject raw/bonf/holm=1/1/1
+  DT -RF  raw=1.59e-08 bonf=2.39e-07 holm=1.59e-07 reject raw/bonf/holm=1/1/1
+  NB -DT  raw=2.41e-05 bonf=0.000361 holm=0.000217 reject raw/bonf/holm=1/1/1
+  DT -GB  raw=3.23e-05 bonf=0.000485 holm=0.000259 reject raw/bonf/holm=1/1/1
+  NB -KNN raw=4.27e-05 bonf=0.000641 holm=0.000299 reject raw/bonf/holm=1/1/1
+  KNN-GB  raw=6.55e-05 bonf=0.000983 holm=0.000393 reject raw/bonf/holm=1/1/1
+  LR -DT  raw=0.00498 bonf=0.0747 holm=0.0249 reject raw/bonf/holm=1/0/1
+  GB -RF  raw=0.00643 bonf=0.0964 holm=0.0257 reject raw/bonf/holm=1/0/1
+  LR -KNN raw=0.00815 bonf=0.122 holm=0.0257 reject raw/bonf/holm=1/0/1
+  LR -NB  raw=0.0175 bonf=0.263 holm=0.0351 reject raw/bonf/holm=1/0/1
+  KNN-DT  raw=0.788 bonf=1 holm=0.788 reject raw/bonf/holm=0/0/0
+  rejected: raw=14 bonferroni=10 holm=14
+
+[8] null simulation: 15 independent exact tests per family, 2000 families
+  P(at least one rejection): raw=0.453 bonferroni=0.035 holm=0.035
+  per-test rejection rate=0.0395 (1186/30000)  1-(1-rate)^15=0.454
+  1-(1-0.05)^15=0.537
+
+[9] Friedman over 14 synthetic data sets, 6 classifiers
+  mean acc  LR=0.8439 NB=0.8255 KNN=0.8741 DT=0.8447 GB=0.8879 RF=0.8969
+  avg rank  LR=4.000 NB=5.357 KNN=3.143 DT=4.786 GB=2.286 RF=1.429
+  chi2_F=44.980 (scipy 44.980, p=1.46e-08)  F_F=23.370 p=2.35e-13 df=(5,65)
+  Nemenyi CD(alpha=0.05)=2.015
+  differ: RF vs LR (rank diff 2.571)
+  differ: RF vs DT (rank diff 3.357)
+  differ: RF vs NB (rank diff 3.929)
+  differ: GB vs DT (rank diff 2.500)
+  differ: GB vs NB (rank diff 3.071)
+  differ: KNN vs NB (rank diff 2.214)
