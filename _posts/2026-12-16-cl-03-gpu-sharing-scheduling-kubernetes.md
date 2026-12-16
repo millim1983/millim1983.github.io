@@ -7,7 +7,8 @@ tags: [gpu-sharing, kubernetes, device-plugin, time-slicing, nvidia-mps, nvidia-
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-16 20:57:32 +09:00
 ---
 
 ## 0. 이 글의 범위
