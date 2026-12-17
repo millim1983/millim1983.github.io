@@ -7,7 +7,8 @@ tags: [lpwan, lorawan, nb-iot, lte-m, link-budget, receiver-sensitivity, psm, ed
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-17 15:43:46 +09:00
 ---
 
 ## 0. 이 글의 범위
