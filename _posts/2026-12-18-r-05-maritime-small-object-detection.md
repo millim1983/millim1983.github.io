@@ -7,7 +7,8 @@ tags: [small-object-detection, maritime-search-and-rescue, seadronessee, mobdron
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-18 14:59:24 +09:00
 ---
 
 이 글은 드론 이미지에서 물에 빠진 사람(익수자)을 찾는 해상 소형 객체 탐지를 정리한 스터디 노트다. 근거는 글 끝 참고 자료의 논문과 공식 문서다. 탐지 결과를 표류 예측과 관제 화면으로 넘기는 뒤쪽 구성은 [해양 디지털트윈 구성](/ax/dt-01-ocean-digital-twin-architecture/) 글에서 다뤘다.
