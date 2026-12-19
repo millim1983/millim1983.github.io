@@ -7,7 +7,8 @@ tags: [statistics, hypothesis-testing, mcnemar-test, paired-bootstrap, 5x2cv, mu
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-19 14:47:54 +09:00
 ---
 
 이 글은 분류 모델 두 개 이상의 정확도 차이를 가설검정으로 판단하는 방법을 정리한 스터디 노트다. [분류 모델 평가 지표의 통계](/questions/st-03-classification-metrics-statistics/)는 분류기 하나의 지표에 신뢰구간을 붙였다. 이 글은 분류기 사이의 차이를 다룬다. 근거는 Dietterich(1998) 사전 공개본, Demsar(2006), 미국통계학회(ASA)의 2016년 p값 성명 보도자료, SciPy 와 statsmodels 문서다. 예제 출력은 모두 8절 코드를 seed 고정으로 실행한 결과다.
