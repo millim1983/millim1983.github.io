@@ -6,7 +6,8 @@ categories: [industry-analysis]
 tags: [agentic-commerce, ai-agent, shopping-agent, agentic-ai-alliance, payment-initiation, digital-fairness-act, consumer-protection, policy]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-23 15:41:18 +09:00
 ---
 
 ## 0. 이 글의 범위
