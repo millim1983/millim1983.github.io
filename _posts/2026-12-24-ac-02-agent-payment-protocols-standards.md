@@ -6,7 +6,8 @@ categories: [design-architecture]
 tags: [agentic-commerce, mcp, a2a, ap2, acp, ucp, x402, web-bot-auth, verifiable-intent, mandate, payment-protocol]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-24 15:52:25 +09:00
 ---
 
 ## 0. 이 글의 범위
