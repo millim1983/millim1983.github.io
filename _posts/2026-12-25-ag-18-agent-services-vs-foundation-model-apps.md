@@ -6,7 +6,8 @@ categories: [industry-analysis]
 tags: [ai-agent, personal-agent, foundation-model, agent-harness, meta-muse, pickle, chatgpt-dots, claude-duet, gemini-agent]
 toc: true
 mermaid: false
-status: ready
+status: published
+date: 2026-12-25 16:09:31 +09:00
 ---
 
 ## 0. 이 글의 범위
