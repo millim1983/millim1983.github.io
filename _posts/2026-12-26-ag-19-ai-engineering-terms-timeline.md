@@ -7,7 +7,8 @@ tags: [prompt-engineering, chain-of-thought, rag, function-calling, mcp, context
 toc: true
 mermaid: false
 math: true
-status: ready
+status: published
+date: 2026-12-26 15:50:11 +09:00
 ---
 
 이 글은 AI 서비스와 에이전트 분야의 용어가 2020년부터 2026년까지 어떻게 바뀌었는지 정리한 스터디 노트다. 근거는 글 끝 참고 자료의 논문, 기반 모델 회사의 공식 글, 용어를 쓴 당사자의 글이다. 표의 날짜는 해당 출처의 게시일이며 용어가 처음 쓰인 날이 아니다. 검색 추이나 논문 수처럼 유행 정도를 재는 지표는 출처 있는 값을 찾지 못해 싣지 않았다. 그래서 「유행했다」 대신 「해당 출처에서 쓰였다」로 적는다. 참고 자료 34건 중 12건이 Anthropic 의 글과 문서다. 2024년 이후 서술에는 한 회사의 용어 사용이 많이 반영돼 있다.
